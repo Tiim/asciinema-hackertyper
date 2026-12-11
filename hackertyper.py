@@ -3,7 +3,7 @@
 
 Plays a .cast file (recorded with `asciinema rec --capture-input`) in the
 terminal. Whenever the recording reaches a keystroke, playback stops and waits
-for you to press any key; everything else (shell output, Claude's responses)
+for you to press any key; everything else (shell output, program responses)
 plays automatically.
 
 Keys while playing:  any key except 0-9 = next keystroke(s)   ctrl+c = quit
