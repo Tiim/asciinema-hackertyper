@@ -81,7 +81,7 @@ python3 hackertyper.py -c 3 -s 2 demo.cast
 - Run `--dry-run` first to check that keystrokes were captured. If it reports
   `0 keystrokes`, the recording was made without `--capture-input`.
 - Digits are reserved for playback control, so press letters or the space bar to type.
-- Both asciinema cast format v2 and v3 are supported.
+- The script plays recordings in the asciicast v3 format, which asciinema 3 writes by default.
 
 ## License
 
